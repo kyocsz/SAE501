@@ -1,0 +1,28 @@
+services:
+  dns:
+    build: ./dns
+    image: lab/dnsmasq:latest
+    container_name: dns
+    restart: unless-stopped
+    volumes:
+      - ./dns/hosts.d:/etc/dnsmasq-hosts:ro
+    logging:
+      driver: syslog
+      options:
+        syslog-address: "udp://192.168.30.20:514"
+        tag: "dns"
+    networks:
+      users-network:
+        ipv4_address: 192.168.10.53
+      services-network:
+        ipv4_address: 192.168.20.53
+      admin-network:
+        ipv4_address: 192.168.30.53
+
+networks:
+  users-network:
+    external: true
+  services-network:
+    external: true
+  admin-network:
+    external: true

@@ -1,0 +1,12 @@
+# IP DNS
+192.168.10.53   dns.internal
+192.168.20.53   dns.internal
+192.168.30.53   dns.internal
+
+# RÉSEAU ADMIN
+192.168.30.10   zabbix.internal
+192.168.30.20   logs.internal
+
+# RÉSEAU SERVICES
+192.168.20.10   web.internal
+192.168.20.40   nas.internal
