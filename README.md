@@ -17,7 +17,7 @@ Ce dépôt documente l'architecture réseau d'une infrastructure conteneurisée 
           │ .10.0/24    │ │ .20.0/24    │ │ .30.0/24    │
           └──────┬──────┘ └──────┬──────┘ └──────┬──────┘
                  │               │               │
-                 ├─ Client (.100)├─ Flask (.10)  ├─ Zabbix-web (.10)
+                 ├─ Client (.100)├─ WEB (.10)    ├─ Zabbix-web (.10)
                  └─ DNS (.53)    ├─ DHCP (.30)   ├─ Zabbix-srv (.11)
                                  ├─ NAS (.40)    ├─ RSyslog (.20)
                                  └─ DNS (.53)    └─ DNS (.53)
