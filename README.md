@@ -37,8 +37,6 @@ Ce dépôt documente l'architecture réseau d'une infrastructure conteneurisée 
 
 ## Inventaire des Conteneurs
 
-> **Note :** Les conteneurs **Firewall** et **DNS** sont multi-homés (connectés simultanément aux trois réseaux).
-
 | Conteneur | Réseau(x) | Adresse(s) IP | Rôle / Service |
 | :--- | :--- | :--- | :--- |
 | **Firewall** | `USERS` / `SERVICES` / `ADMIN` | `192.168.10.254`<br>`192.168.20.254`<br>`192.168.30.254` | Routage inter-VLAN et filtrage des flux |
