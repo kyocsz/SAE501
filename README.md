@@ -27,8 +27,6 @@ Ce dépôt documente l'architecture réseau d'une infrastructure conteneurisée 
 
 ## Plan d'Adressage
 
-L'ensemble de l'infrastructure repose sur la plage d'adressage privée `192.168.0.0/16`, découpée en trois sous-réseaux `/24` :
-
 | Réseau | Sous-réseau | Passerelle | Rôle |
 | :--- | :--- | :--- | :--- |
 | **USERS** | `192.168.10.0/24` | `192.168.10.254` | Zone des postes clients et utilisateurs |
