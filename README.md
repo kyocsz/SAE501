@@ -4,6 +4,13 @@ Ce dépôt documente l'architecture réseau d'une infrastructure conteneurisée 
 
 ---
 
+## Documentation
+
+- [Guide d'exploitation](./Docs/GuideExploitation.md)
+- [Tableau de filtrage](./Docs/TableauFiltrage.md)
+
+---
+
 ## Topologie Globale
 
 ```text
@@ -48,13 +55,3 @@ Ce dépôt documente l'architecture réseau d'une infrastructure conteneurisée 
 | **Zabbix-web** | `ADMIN` | `192.168.30.10` | Interface front-end de supervision |
 | **Zabbix-server** | `ADMIN` | `192.168.30.11` | Moteur central de collecte et d'alerting |
 | **RSyslog** | `ADMIN` | `192.168.30.20` | Serveur de centralisation des journaux (logs) |
-
----
-
-## Politique de Sécurité & Matrice des Flux
-
-> *Cette section sera mise à jour une fois les règles de filtrage du pare-feu définies.*
-
-| Source | Destination | Protocole / Port | Action | Justification |
-| :--- | :--- | :--- | :---: | :--- |
-| *À définir* | *À définir* | *À définir* | 🟢 / 🔴 | *À définir* |
