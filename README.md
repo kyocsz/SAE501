@@ -2,14 +2,10 @@
 
 Ce dépôt documente l'architecture réseau d'une infrastructure conteneurisée sous Docker, segmentée en trois zones distinctes (`USERS`, `SERVICES`, `ADMIN`) pour garantir l'isolation et la sécurité des flux.
 
----
-
 ## Documentation
 
 - [Guide d'exploitation](./Docs/GuideExploitation.md)
 - [Tableau de filtrage](./Docs/TableauFiltrage.md)
-
----
 
 ## Topologie Globale
 
