@@ -1,11 +1,11 @@
 services:
   dns:
-    build: ./dns
+    build: .
     image: lab/dnsmasq:latest
     container_name: dns
     restart: unless-stopped
     volumes:
-      - ./dns/hosts.d:/etc/dnsmasq-hosts:ro
+      - ./hosts.d:/etc/dnsmasq-hosts:ro
     logging:
       driver: syslog
       options:
