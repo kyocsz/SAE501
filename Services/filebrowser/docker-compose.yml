@@ -29,3 +29,5 @@ services:
 networks:
   services-network:
     external: true
+
+# Le mot de passe c'est Progtr001!!!
