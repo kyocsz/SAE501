@@ -3,6 +3,13 @@ services:
     image: filebrowser/filebrowser:latest
     container_name: filebrowser
     restart: unless-stopped
+    user: "0:0"
+    cap_add:
+      - NET_ADMIN
+    entrypoint:
+      - /bin/sh
+      - -c
+      - "ip route replace default via 192.168.20.254 && exec /init.sh"
     volumes:
       - ./Files:/srv
       - ./filebrowser.db:/database/filebrowser.db
@@ -11,7 +18,7 @@ services:
       - PUID=1000
       - PGID=1000
     logging:
-      driver: syslog
+      driver: "syslog"
       options:
         syslog-address: "udp://192.168.30.20:514"
         tag: "filebrowser"
