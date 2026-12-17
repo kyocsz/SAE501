@@ -139,6 +139,8 @@ docker exec client-users nc -zv -w 3 192.168.30.10 8080
 docker exec client-users nc -zv -w 3 192.168.20.10 22
 ```
 
+Résultat obtenu :
+
 ```
 PING 192.168.30.20 (192.168.30.20) 56(84) bytes of data.
 
