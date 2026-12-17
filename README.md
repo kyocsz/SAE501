@@ -6,6 +6,7 @@ Ce dépôt documente l'architecture réseau d'une infrastructure conteneurisée 
 
 - [Guide d'exploitation](./Docs/GuideExploitation.md)
 - [Tableau de filtrage](./Docs/TableauFiltrage.md)
+- [Test et Validation](./Docs/Validation.md)
 
 ## Topologie Globale
 
