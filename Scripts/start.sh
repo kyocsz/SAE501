@@ -12,7 +12,7 @@ for service in \
   Users/client
 do
   echo "==> $service"
-  docker compose -f "$service/docker-compose.yml" up -d
+  docker compose -f "../$service/docker-compose.yml" up -d
 done
 
 docker ps --format 'table {{.Names}}\t{{.Status}}'
